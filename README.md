@@ -20,6 +20,7 @@ Keywords: expense management software, spend management platform, expense report
   <a href="https://github.com/ishandutta2007/Awesome-Expense-Management-Platform/network"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Expense-Management-Platform?style=flat-square&logo=github" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Expense-Management-Platform/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Expense-Management-Platform?style=flat-square" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Expense-Management-Platform/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 ---
