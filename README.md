@@ -18,7 +18,7 @@ Keywords: expense management software, spend management platform, expense report
 ## 📑 Table of Contents
 
 - [🏆 Top Expense Management Platforms](#-top-expense-management-platforms)
-- [☁️ SaaS / Hosted Platforms (with pricing & free tiers)](#-saas--hosted-platforms-with-pricing--free-tiers)
+- [☁️ SaaS / Hosted Platforms (with pricing & free tiers)](#️-saas--hosted-platforms-with-pricing--free-tiers)
 - [🐙 Open-Source Software (with star counts)](#-open-source-software-with-star-counts)
 - [🚀 Quick Start Recommendations](#-quick-start-recommendations)
 - [🤝 Contributing](#-contributing)
