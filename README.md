@@ -1,11 +1,15 @@
-# Awesome-Expense-Management-Platform
+<div align="center">
+
+![Awesome Expense Management Platform](assets/banner.svg)
+
+</div>
 
 # Awesome-Expense-Management-Platform
 
 # Awesome-Expense-Management-Platform
 
-Markdown
-Copy
+# Awesome-Expense-Management-Platform
+
 ## Top Expense Management Platforms
 
 A curated list of leading expense management and spend management platforms for receipt capture, expense reporting, corporate cards, reimbursements, policy enforcement, approvals, and accounting integrations.  
