@@ -6,7 +6,7 @@
 
 Markdown
 Copy
-# Top Expense Management Platforms
+## Top Expense Management Platforms
 
 A curated list of leading expense management and spend management platforms for receipt capture, expense reporting, corporate cards, reimbursements, policy enforcement, approvals, and accounting integrations.  
 **Primary focus: open-source software.**
