@@ -71,7 +71,7 @@ Fully featured open-source expense management platforms comparable to commercial
 
 ### 🧱 Core Frameworks & Expense / Finance Platforms
 
-| Project | Description | License | Notes | Stars |
+| Project | Description | License | Notes | Github_Stars |
 |---------|-------------|---------|-------|-------|
 | **[Maybe Finance](https://github.com/maybe-finance/maybe)** | Open-source personal finance & net worth tracker with budgeting, transaction import, portfolio monitoring, and AI-assisted insights. A modern self-hosted alternative to closed finance apps. | AGPL-3.0 | Leading open-source personal finance / FIRE tracking platform | [![GitHub Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) 54.3k |
 | **[Odoo Community](https://www.odoo.com/)** + Expenses app | Full open-source ERP with a dedicated Expenses module: receipt OCR/scanning, mobile submission, multi-level approvals, reimbursements, categories, and tight accounting integration. Extensible via OCA modules. | LGPLv3 | Best open-source business expense solution when paired with accounting | [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) 53.7k |
