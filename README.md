@@ -41,21 +41,21 @@ Fully featured open-source expense management platforms comparable to commercial
 
 ### Core Frameworks & Expense / Finance Platforms
 
-| Project | Description | License | Notes |
-|---------|-------------|---------|-------|
-| **[Odoo Community](https://www.odoo.com/)** + Expenses app | Full open-source ERP with a dedicated Expenses module: receipt OCR/scanning, mobile submission, multi-level approvals, reimbursements, categories, and tight accounting integration. Extensible via OCA modules. | LGPLv3 | Best open-source business expense solution when paired with accounting |
-| **[ERPNext](https://github.com/frappe/erpnext)** | Open-source ERP with expense claims, employee advances, accounting integration, multi-company support, and workflow approvals. Highly customizable. | GPL-3.0 | Strong alternative for mid-size organizations |
-| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | Self-hosted personal (and multi-user capable) finance manager. Budgets, categories, tags, recurring transactions, rules, reporting, and import tools. Excellent privacy-focused tracking. | AGPL-3.0 | Leading self-hosted personal/team finance tracker |
-| **[Expense.fyi](https://github.com/gokulkrishh/expense.fyi)** | Open-source expense tracker for incomes, expenses, investments, and subscriptions with categorization and on-the-go logging. | AGPL-3.0 | Modern web-based expense tracker |
-| **[BetterTracker](https://github.com/panteLx/BetterTracker)** | Self-hosted multi-user expense and income tracker with custom categories, recurring schedules, statistics, public sharing, and admin panel. | MIT | Multi-user self-hosted tracker |
-| **[ExpenseOwl](https://github.com/tanq16/expenseowl)** | Simple self-hosted expense tracker focused on manual recording, recurring transactions, categories, dashboard, and CSV import/export. | MIT | Lightweight self-hosted option |
+| Project | Description | License | Notes | Stars |
+|---------|-------------|---------|-------|-------|
+| **[Odoo Community](https://www.odoo.com/)** + Expenses app | Full open-source ERP with a dedicated Expenses module: receipt OCR/scanning, mobile submission, multi-level approvals, reimbursements, categories, and tight accounting integration. Extensible via OCA modules. | LGPLv3 | Best open-source business expense solution when paired with accounting | [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) 53.6k |
+| **[ERPNext](https://github.com/frappe/erpnext)** | Open-source ERP with expense claims, employee advances, accounting integration, multi-company support, and workflow approvals. Highly customizable. | GPL-3.0 | Strong alternative for mid-size organizations | [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) 37.9k |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** | Self-hosted personal (and multi-user capable) finance manager. Budgets, categories, tags, recurring transactions, rules, reporting, and import tools. Excellent privacy-focused tracking. | AGPL-3.0 | Leading self-hosted personal/team finance tracker | [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) 24.3k |
+| **[ExpenseOwl](https://github.com/tanq16/expenseowl)** | Simple self-hosted expense tracker focused on manual recording, recurring transactions, categories, dashboard, and CSV import/export. | MIT | Lightweight self-hosted option | [![GitHub Stars](https://img.shields.io/github/stars/tanq16/expenseowl?style=social&color=white)](https://github.com/tanq16/expenseowl/stargazers) 1.5k |
+| **[Expense.fyi](https://github.com/gokulkrishh/expense.fyi)** | Open-source expense tracker for incomes, expenses, investments, and subscriptions with categorization and on-the-go logging. | AGPL-3.0 | Modern web-based expense tracker | [![GitHub Stars](https://img.shields.io/github/stars/gokulkrishh/expense.fyi?style=social&color=white)](https://github.com/gokulkrishh/expense.fyi/stargazers) 760 |
+| **[BetterTracker](https://github.com/panteLx/BetterTracker)** | Self-hosted multi-user expense and income tracker with custom categories, recurring schedules, statistics, public sharing, and admin panel. | MIT | Multi-user self-hosted tracker | [![GitHub Stars](https://img.shields.io/github/stars/panteLx/BetterTracker?style=social&color=white)](https://github.com/panteLx/BetterTracker/stargazers) 1 |
 
 ### Specialized Libraries & Related Tools
 
-| Project | Description | Focus Area |
-|---------|-------------|---------|
-| **[OCA hr-expense modules](https://github.com/OCA/hr-expense)** | Community modules extending Odoo Expenses (advances, petty cash, tier validation, invoices, sequences, etc.). | Odoo expense enhancements |
-| **[DollarDollar / FinPal-style tools](https://github.com/harung1993/dollardollar)** | Self-hosted money management and expense-splitting services with multi-currency, budgets, and collaborative features. | Expense splitting & tracking |
+| Project | Description | Focus Area | Stars |
+|---------|-------------|---------|-------|
+| **[DollarDollar / FinPal-style tools](https://github.com/harung1993/dollardollar)** | Self-hosted money management and expense-splitting services with multi-currency, budgets, and collaborative features. | Expense splitting & tracking | [![GitHub Stars](https://img.shields.io/github/stars/harung1993/dollardollar?style=social&color=white)](https://github.com/harung1993/dollardollar/stargazers) 326 |
+| **[OCA hr-expense modules](https://github.com/OCA/hr-expense)** | Community modules extending Odoo Expenses (advances, petty cash, tier validation, invoices, sequences, etc.). | Odoo expense enhancements | [![GitHub Stars](https://img.shields.io/github/stars/OCA/hr-expense?style=social&color=white)](https://github.com/OCA/hr-expense/stargazers) 70 |
 | **General open-source ERP/accounting** | Dolibarr, Tryton, Akaunting, and similar systems often include expense or claims modules that can be extended. | ERP-integrated expenses |
 | **Receipt OCR / document tools** | Tesseract, paperless-ngx, or custom pipelines can be combined with trackers for receipt processing. | Document capture |
 | **Budgeting & personal finance** | Actual Budget, Ghostfolio, and other open-source finance apps can support team expense tracking with customization. | Broader finance tracking |
