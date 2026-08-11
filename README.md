@@ -10,16 +10,16 @@
 
 # Awesome-Expense-Management-Platform
 
-## Top Expense Management Platforms
+## 🏆 Top Expense Management Platforms
 
-A curated list of leading expense management and spend management platforms for receipt capture, expense reporting, corporate cards, reimbursements, policy enforcement, approvals, and accounting integrations.  
-**Primary focus: open-source software.**
+A curated list of leading 💸 expense management and spend management platforms for 🧾 receipt capture, expense reporting, 💳 corporate cards, reimbursements, policy enforcement, approvals, and accounting integrations.  
+**Primary focus: 🔓 open-source software.**
 
 Commercial / hosted platforms are listed separately for completeness. Open-source alternatives and community tools are emphasized throughout.
 
 ---
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Key Focus | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 |----------|-------------|-----------|---------|-----------------|------------------------------------|
@@ -39,11 +39,11 @@ Commercial / hosted platforms are listed separately for completeness. Open-sourc
 
 ---
 
-## Open-Source Softwares
+## 🐙 Open-Source Softwares
 
 Fully featured open-source expense management platforms comparable to commercial SaaS (with corporate cards, real-time policy, OCR, multi-entity, etc.) are relatively limited. Strong options exist for self-hosted expense tracking, ERP-integrated expenses, personal/team finance, and modular extensions.
 
-### Core Frameworks & Expense / Finance Platforms
+### 🧱 Core Frameworks & Expense / Finance Platforms
 
 | Project | Description | License | Notes | Stars |
 |---------|-------------|---------|-------|-------|
@@ -62,7 +62,7 @@ Fully featured open-source expense management platforms comparable to commercial
 | **[Expense.fyi](https://github.com/gokulkrishh/expense.fyi)** | Open-source expense tracker for incomes, expenses, investments, and subscriptions with categorization and on-the-go logging. | AGPL-3.0 | Modern web-based expense tracker | [![GitHub Stars](https://img.shields.io/github/stars/gokulkrishh/expense.fyi?style=social&color=white)](https://github.com/gokulkrishh/expense.fyi/stargazers) 760 |
 | **[BetterTracker](https://github.com/panteLx/BetterTracker)** | Self-hosted multi-user expense and income tracker with custom categories, recurring schedules, statistics, public sharing, and admin panel. | MIT | Multi-user self-hosted tracker | [![GitHub Stars](https://img.shields.io/github/stars/panteLx/BetterTracker?style=social&color=white)](https://github.com/panteLx/BetterTracker/stargazers) 1 |
 
-### Specialized Libraries & Related Tools
+### 🔧 Specialized Libraries & Related Tools
 
 | Project | Description | Focus Area | Stars |
 |---------|-------------|---------|-------|
@@ -74,7 +74,7 @@ Fully featured open-source expense management platforms comparable to commercial
 | **Receipt OCR / document tools** | Tesseract, paperless-ngx, or custom pipelines can be combined with trackers for receipt processing. | Document capture |
 | **Budgeting & personal finance** | Actual Budget, Ghostfolio, and other open-source finance apps can support team expense tracking with customization. | Broader finance tracking |
 
-### Additional Notable Open-Source Tools
+### ⭐ Additional Notable Open-Source Tools
 
 - **Self-hosted finance trackers** — Multiple community projects for personal or small-team expense logging with categories, tags, and reports.
 - **ERPNext / Odoo customizations** — Common route for organizations needing policy workflows, multi-level approvals, and GL integration without SaaS lock-in.
@@ -86,7 +86,7 @@ Fully featured open-source expense management platforms comparable to commercial
 
 ---
 
-## Quick Start Recommendations
+## 🚀 Quick Start Recommendations
 
 | Goal | Recommended Starting Point |
 |------|---------------------------|
@@ -103,7 +103,7 @@ Fully featured open-source expense management platforms comparable to commercial
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 Contributions, corrections, and new open-source projects are welcome.  
 Please open an issue or pull request.
