@@ -98,3 +98,4 @@ Please open an issue or pull request.
 
 **Last updated:** August 2026  
 Emphasizing open-source tools while documenting the major commercial platforms for context. Mature open-source options center on ERP modules (Odoo, ERPNext) and self-hosted trackers (Firefly III and others); full corporate-card + real-time policy platforms remain predominantly commercial.
+# Awesome-Expense-Management-Platform
