@@ -1,25 +1,41 @@
 <div align="center">
 
-![Awesome Expense Management Platform](assets/banner.svg)
+![Awesome Expense Management Platform - best expense management software, SaaS pricing, free tiers and open-source alternatives](assets/banner.svg)
 
 </div>
 
-# Awesome-Expense-Management-Platform
+<!--
+Description: A curated awesome-list of the best expense management software and spend management platforms in 2026 — including SaaS pricing, free tier limits, company valuations, and open-source expense tracking alternatives.
+Keywords: expense management software, spend management platform, expense reporting, corporate cards, receipt scanning, reimbursement software, open-source expense tracker, best expense management tools, expense management pricing, free expense management software
+-->
 
-# Awesome-Expense-Management-Platform
+<h1 align="center">💳 Awesome Expense Management Platforms</h1>
 
-# Awesome-Expense-Management-Platform
+<p align="center"><strong>The definitive list of the best expense management software, spend management platforms, and open-source expense trackers — with pricing, free tier limits, and company sizes.</strong></p>
+
+---
+
+## 📑 Table of Contents
+
+- [🏆 Top Expense Management Platforms](#-top-expense-management-platforms)
+- [☁️ SaaS / Hosted Platforms (with pricing & free tiers)](#-saas--hosted-platforms-with-pricing--free-tiers)
+- [🐙 Open-Source Software (with star counts)](#-open-source-software-with-star-counts)
+- [🚀 Quick Start Recommendations](#-quick-start-recommendations)
+- [🤝 Contributing](#-contributing)
+
+---
 
 ## 🏆 Top Expense Management Platforms
 
-A curated list of leading 💸 expense management and spend management platforms for 🧾 receipt capture, expense reporting, 💳 corporate cards, reimbursements, policy enforcement, approvals, and accounting integrations.  
+A curated list of leading 💸 expense management and spend management platforms for 🧾 receipt capture, expense reporting, 💳 corporate cards, reimbursements, policy enforcement, approvals, and accounting integrations. Whether you are looking for **best-in-class SaaS expense software**, **self-hosted open-source expense trackers**, or **free expense management tools for small teams**, this list has you covered.
+
 **Primary focus: 🔓 open-source software.**
 
 Commercial / hosted platforms are listed separately for completeness. Open-source alternatives and community tools are emphasized throughout.
 
 ---
 
-## ☁️ SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms (with pricing & free tiers)
 
 | Platform | Description | Key Focus | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 |----------|-------------|-----------|---------|-----------------|------------------------------------|
@@ -39,7 +55,7 @@ Commercial / hosted platforms are listed separately for completeness. Open-sourc
 
 ---
 
-## 🐙 Open-Source Softwares
+## 🐙 Open-Source Software (with star counts)
 
 Fully featured open-source expense management platforms comparable to commercial SaaS (with corporate cards, real-time policy, OCR, multi-entity, etc.) are relatively limited. Strong options exist for self-hosted expense tracking, ERP-integrated expenses, personal/team finance, and modular extensions.
 
